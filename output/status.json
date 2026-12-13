@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 00:33:03",
+  "updated_at": "2026-12-13 23:35:00",
   "repo": "ccttyylab/ys-sources",
   "sources": [
     {
@@ -112,9 +112,8 @@
       "id": "moyu",
       "name": "🚀摸鱼儿",
       "ok": true,
-      "used_url": "(缓存)",
-      "error": "UA=Mozilla/5.0: 401 Client Error:  for url: https://6800.kstore.vip/fish.json；UA=okhttp/3.12.0: 401 Client Error:  for url: https://6800.kstore.vip/fish.json",
-      "cached": true
+      "used_url": "https://6800.kstore.vip/fish.json",
+      "error": null
     },
     {
       "id": "cainisi",
