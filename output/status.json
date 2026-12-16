@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 05:15:18",
+  "updated_at": "2026-12-16 21:13:12",
   "repo": "ccttyylab/ys-sources",
   "sources": [
     {
@@ -91,8 +91,9 @@
       "id": "xiangyaqing",
       "name": "🚀香雅情线路",
       "ok": true,
-      "used_url": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
-      "error": null
+      "used_url": "(缓存)",
+      "error": "UA=Mozilla/5.0: HTTPSConnectionPool(host='ghfast.top', port=443): Max retries exceeded with url: /https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json (Caused by NameResolutionError(\"HTTPSConnection(host='ghfast.top', port=443): Failed to resolve 'ghfast.top' ([Errno -2] Name or service not known)\"))；UA=okhttp/3.12.0: HTTPSConnectionPool(host='ghfast.top', port=443): Max retries exceeded with url: /https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json (Caused by NameResolutionError(\"HTTPSConnection(host='ghfast.top', port=443): Failed to resolve 'ghfast.top' ([Errno -2] Name or service not known)\"))",
+      "cached": true
     },
     {
       "id": "jianpian",
