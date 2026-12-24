@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 03:48:24",
+  "updated_at": "2026-12-24 16:20:39",
   "repo": "ccttyylab/ys-sources",
   "sources": [
     {
@@ -106,8 +106,9 @@
       "id": "junge",
       "name": "🚀俊哥",
       "ok": true,
-      "used_url": "http://home.jundie.top:81/top98.json",
-      "error": null
+      "used_url": "(缓存)",
+      "error": "UA=Mozilla/5.0: 500 Server Error: Internal Server Error for url: http://home.jundie.top:81/top98.json；UA=okhttp/3.12.0: 500 Server Error: Internal Server Error for url: http://home.jundie.top:81/top98.json",
+      "cached": true
     },
     {
       "id": "moyu",
