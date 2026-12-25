@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 16:40:04",
+  "updated_at": "2026-12-26 03:37:39",
   "repo": "ccttyylab/ys-sources",
   "sources": [
     {
@@ -78,7 +78,7 @@
       "name": "🚀盒子迷",
       "ok": true,
       "used_url": "(缓存)",
-      "error": "UA=Mozilla/5.0: HTTPSConnectionPool(host='xn--i8sz35d1yr.top', port=443): Max retries exceeded with url: /%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96 (Caused by ConnectTimeoutError(<HTTPSConnection(host='xn--i8sz35d1yr.top', port=443) at 0x7fc4ccddb190>, 'Connection to xn--i8sz35d1yr.top timed out. (connect timeout=15)'))；UA=okhttp/3.12.0: HTTPSConnectionPool(host='xn--i8sz35d1yr.top', port=443): Max retries exceeded with url: /%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96 (Caused by ConnectTimeoutError(<HTTPSConnection(host='xn--i8sz35d1yr.top', port=443) at 0x7fc4ccc03e10>, 'Connection to xn--i8sz35d1yr.top timed out. (connect timeout=15)'))",
+      "error": "UA=Mozilla/5.0: HTTPSConnectionPool(host='xn--i8sz35d1yr.top', port=443): Max retries exceeded with url: /%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96 (Caused by ConnectTimeoutError(<HTTPSConnection(host='xn--i8sz35d1yr.top', port=443) at 0x7f38a780aa90>, 'Connection to xn--i8sz35d1yr.top timed out. (connect timeout=15)'))；UA=okhttp/3.12.0: HTTPSConnectionPool(host='xn--i8sz35d1yr.top', port=443): Max retries exceeded with url: /%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96 (Caused by ConnectTimeoutError(<HTTPSConnection(host='xn--i8sz35d1yr.top', port=443) at 0x7f38a7d9c4d0>, 'Connection to xn--i8sz35d1yr.top timed out. (connect timeout=15)'))",
       "cached": true
     },
     {
@@ -108,7 +108,7 @@
       "name": "🚀俊哥",
       "ok": true,
       "used_url": "(缓存)",
-      "error": "UA=Mozilla/5.0: HTTPConnectionPool(host='home.jundie.top', port=81): Max retries exceeded with url: /top98.json (Caused by ConnectTimeoutError(<HTTPConnection(host='home.jundie.top', port=81) at 0x7fc4ccc37590>, 'Connection to home.jundie.top timed out. (connect timeout=15)'))；UA=okhttp/3.12.0: HTTPConnectionPool(host='home.jundie.top', port=81): Max retries exceeded with url: /top98.json (Caused by ConnectTimeoutError(<HTTPConnection(host='home.jundie.top', port=81) at 0x7fc4ccdf0950>, 'Connection to home.jundie.top timed out. (connect timeout=15)'))",
+      "error": "UA=Mozilla/5.0: HTTPConnectionPool(host='home.jundie.top', port=81): Max retries exceeded with url: /top98.json (Caused by ConnectTimeoutError(<HTTPConnection(host='home.jundie.top', port=81) at 0x7f38a780a890>, 'Connection to home.jundie.top timed out. (connect timeout=15)'))；UA=okhttp/3.12.0: HTTPConnectionPool(host='home.jundie.top', port=81): Max retries exceeded with url: /top98.json (Caused by ConnectTimeoutError(<HTTPConnection(host='home.jundie.top', port=81) at 0x7f38a7803b90>, 'Connection to home.jundie.top timed out. (connect timeout=15)'))",
       "cached": true
     },
     {
