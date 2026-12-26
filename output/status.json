@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 16:13:45",
+  "updated_at": "2026-12-27 02:40:38",
   "repo": "ccttyylab/ys-sources",
   "sources": [
     {
@@ -78,7 +78,7 @@
       "name": "🚀盒子迷",
       "ok": true,
       "used_url": "(缓存)",
-      "error": "UA=Mozilla/5.0: HTTPSConnectionPool(host='xn--i8sz35d1yr.top', port=443): Max retries exceeded with url: /%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96 (Caused by ConnectTimeoutError(<HTTPSConnection(host='xn--i8sz35d1yr.top', port=443) at 0x7f1e80a47750>, 'Connection to xn--i8sz35d1yr.top timed out. (connect timeout=15)'))；UA=okhttp/3.12.0: HTTPSConnectionPool(host='xn--i8sz35d1yr.top', port=443): Max retries exceeded with url: /%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96 (Caused by ConnectTimeoutError(<HTTPSConnection(host='xn--i8sz35d1yr.top', port=443) at 0x7f1e8087b890>, 'Connection to xn--i8sz35d1yr.top timed out. (connect timeout=15)'))",
+      "error": "UA=Mozilla/5.0: HTTPSConnectionPool(host='xn--i8sz35d1yr.top', port=443): Max retries exceeded with url: /%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96 (Caused by ConnectTimeoutError(<HTTPSConnection(host='xn--i8sz35d1yr.top', port=443) at 0x7f1deecf5590>, 'Connection to xn--i8sz35d1yr.top timed out. (connect timeout=15)'))；UA=okhttp/3.12.0: HTTPSConnectionPool(host='xn--i8sz35d1yr.top', port=443): Max retries exceeded with url: /%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96 (Caused by ConnectTimeoutError(<HTTPSConnection(host='xn--i8sz35d1yr.top', port=443) at 0x7f1deedf6e90>, 'Connection to xn--i8sz35d1yr.top timed out. (connect timeout=15)'))",
       "cached": true
     },
     {
